@@ -1,0 +1,34 @@
+[
+  {
+    "viewport": {
+      "name": "desktop",
+      "width": 1440,
+      "height": 950
+    },
+    "data": {
+      "title": "Deep Learning for On-Field ACL Injury Forecasting",
+      "imageComplete": true,
+      "imageSize": "1672x941",
+      "horizontalOverflow": false,
+      "sectionCount": 9,
+      "visibleButtons": 12
+    },
+    "consoleErrors": []
+  },
+  {
+    "viewport": {
+      "name": "mobile",
+      "width": 390,
+      "height": 844
+    },
+    "data": {
+      "title": "Deep Learning for On-Field ACL Injury Forecasting",
+      "imageComplete": true,
+      "imageSize": "1672x941",
+      "horizontalOverflow": false,
+      "sectionCount": 9,
+      "visibleButtons": 12
+    },
+    "consoleErrors": []
+  }
+]
